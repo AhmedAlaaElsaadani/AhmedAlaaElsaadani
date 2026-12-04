@@ -4,7 +4,7 @@
 
 ### 🚀 Full-Stack Developer
 
-**React · Next.js** front-ends &nbsp;|&nbsp; **ASP.NET** back-ends
+**React · Next.js** front-ends &nbsp;|&nbsp; **Django / DRF · ASP.NET Core** back-ends
 
 Building bilingual **Arabic (RTL) / English** production web apps, SaaS platforms,
 and real-time AI products for clients across the **MENA region**.
@@ -34,7 +34,7 @@ and real-time AI products for clients across the **MENA region**.
 
 ## 👤 About
 
-Full-stack developer focused on **modern, multilingual web products**. I build polished front-ends with **React** and **Next.js**, backed by **ASP.NET** — shipping company websites, e-commerce, SaaS platforms, and real-time AI features for clients across the **MENA region**.
+Full-stack developer focused on **modern, multilingual web products**. I build polished front-ends with **React** and **Next.js**, backed by **Django REST Framework** or **ASP.NET Core** — shipping company websites, e-commerce, SaaS platforms, and real-time AI features for clients across the **MENA region**.
 
 I like owning a product **end-to-end**:
 
@@ -59,6 +59,9 @@ I like owning a product **end-to-end**:
 
 **Back-End**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
@@ -74,6 +77,7 @@ I like owning a product **end-to-end**:
 
 **Data & Tooling**
 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -91,6 +95,10 @@ I like owning a product **end-to-end**:
 ## 🌐 Web Apps
 | Project | Description | Stack | Links | Built |
 |---|---|---|---|---|
+| 🆕 **DIMCIB Dresden e.V. — Haus des Friedens** | Association website in 4 languages (DE/AR/EN/FR) with a role-based staff dashboard, translation workflow and WCAG 2.2 AA checks — **front-end + Django/DRF backend** | Next.js 16, Django/DRF | 🟢 [dimci-verein.de](https://dimci-verein.de) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
+| 🆕 **Ideal Fruitful** | Export-company platform in 6 languages (incl. Arabic RTL): staff dashboard, container tracking, PWA, SEO — **front-end + Django/DRF backend** | Next.js, Django/DRF, MySQL | 🚧 launching soon · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
+| 🆕 **Tamiuzz — HRMS** | Marketing site for an HR-management product, ~260 unit tests + Playwright | Next.js 15 | 🟢 [hrms.tamiuzz.com](https://hrms.tamiuzz.com) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
+| 🆕 **Tamiuzz — Call Center** | Landing page, static export, 155 tests | Next.js 16 | 🟢 [call-center.tamiuzz.com](https://call-center.tamiuzz.com) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
 | **Tamiuzz — Corporate Site** | Multilingual company website, SSR + SEO, dark mode | Next.js 16, React 19 | 🟢 [tamiuzz.com](https://tamiuzz.com) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
 | **Tamiuzz — E-commerce** | Online store with live storefront | Next.js 16, TypeScript | 🟢 [shop.tamiuzz.com](https://shop.tamiuzz.com/ar) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
 | **IZITechs — Company Site** | Corporate website (maps, i18n) | React/Vite · Next.js + MUI | 🟢 [izitechs.com](https://izitechs.com) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
@@ -112,6 +120,7 @@ I like owning a product **end-to-end**:
 ## 🧩 SaaS Products
 | Product | Description | Stack | Links | Built |
 |---|---|---|---|---|
+| **Alister** | SaaS for Amazon & Noon marketplace sellers — listings, photo studio, ad automation; marketing site + seller & admin dashboards — **React SPA + Django/DRF backend** | React 19, Django/DRF | 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
 | **Hasna** | Islamic companion app — landing | Next.js 15, Tailwind 4 | 🟢 [hasana.izitechs.com](https://hasana.izitechs.com/ar) · 🔒 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 | **ECMS** | Education-Center Management System — landing | Next.js 16, Tailwind 4 | 🟢 [ecms.izitechs.com](https://ecms.izitechs.com) · 🔒 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 | **Edrak** | Learning platform | Next.js 16 | 🟢 [edrak.izitechs.com](https://edrak.izitechs.com) · 🔒 | ![AI](https://img.shields.io/badge/AI--assisted-8957e5) |
@@ -129,7 +138,7 @@ Deep-learning research on **protein–protein interaction (PPI) site prediction*
 
 | Project | Description | Stack | Links | Built |
 |---|---|---|---|---|
-| **Enhanced PPI-Site Prediction** 📄 | DL models (CNN with attention & imbalance-aware training; GraphPPIS GNN) predicting protein–protein interaction sites from sequence & 3D structure — **published at IEEE IMSA 2025** | Python, TensorFlow, PyTorch | 🤖 🌐 [code](https://github.com/memoelsamadony/enhanced-ppi-site-prediction) · 📄 [paper](https://ieeexplore.ieee.org/abstract/document/11167514) · 👥 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
+| **Enhanced PPI-Site Prediction** 📄 | CNN with attention modules & imbalance-aware training predicting protein–protein interaction sites from protein sequence alone — **published at IEEE IMSA 2025** | Python, TensorFlow, PyTorch | 🤖 🌐 [code](https://github.com/memoelsamadony/enhanced-ppi-site-prediction) · 📄 [paper](https://ieeexplore.ieee.org/abstract/document/11167514) · 👥 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 | **GenoV** ⏸️ | Interactive 3D viewer — the **front-end for the published paper**, visualizing predicted interaction sites on protein structures | React, 3Dmol, Chart.js, HuggingFace | ⏸️ 🤖 🔒 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 
 ## ⚙️ Back-End (.NET / C#)

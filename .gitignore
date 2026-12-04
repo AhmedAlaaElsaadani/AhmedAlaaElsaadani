@@ -1,0 +1,7 @@
+# Portfolio repo — publish only the README.
+# Ignore everything...
+*
+
+# ...except the README and this ignore file itself.
+!.gitignore
+!Readme.md
