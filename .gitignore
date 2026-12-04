@@ -4,4 +4,4 @@
 
 # ...except the README and this ignore file itself.
 !.gitignore
-!Readme.md
+!README.md
