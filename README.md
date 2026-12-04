@@ -165,14 +165,14 @@ Deep-learning research on **protein–protein interaction (PPI) site prediction*
 | **Build a Board-Game Agent** | Chess engine + GUI — Minimax / Alpha-Beta agents (Cairo University) | Python, Pygame | 🌐 [code](https://github.com/memoelsamadony/Build_Board_Game_Agent) · 👥 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 | **AI-Powered Data Storytelling** | LLM data→narrative pipeline with tone-moderation agent (TU Dresden) | Python, Ollama, Claude | 🌐 [code](https://github.com/memoelsamadony/ai-powered-data-storytelling) · 👥 | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 | **Breast Cancer Classifier** | ML model classifying tumors as benign/malignant | Python, ML | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Breast-Cancer-Classifier) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
-| **Pneumonia Detection** | Deep-learning model detecting pneumonia from chest X-rays | Python, DL | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Pneumonia-Detection-) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
+| **Pneumonia Detection** | Deep-learning model detecting pneumonia from chest X-rays | Python, DL | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Pneumonia-Detection) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 | **Arabic Characters Classification** | Deep-learning classifier for Arabic characters | Python, DL | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Arabic-Characters-Classification) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 
 ### ⚙️ Back-End
 | Project | Description | Stack | Links | Built |
 |---|---|---|---|---|
 | **Company System MVC** | Manage employees, departments & projects | ASP.NET MVC, C#, MSSQL, EF | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Company-System-MVC) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
-| **Talabat API** | Restaurant ordering — menu, orders, delivery | ASP.NET, EF, Stripe, Swagger | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Talapat-APIs) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
+| **Talabat API** | E-commerce REST API — Clean Architecture, search & pagination, JWT, Redis basket, orders | ASP.NET Core, EF Core, Redis, Swagger | 🌐 [code](https://github.com/AhmedAlaaElsaadani/Talapat-APIs) | ![hand](https://img.shields.io/badge/hand--coded-57606a) |
 
 ---
 
